@@ -26,11 +26,15 @@ REACT_APP_IP=http://localhost:8000/
 ```
 
 **Step 4:  Run _docker-compose _**
-```docker-compose up```
+```
+docker-compose up
+```
 
 **Step 5: Create _adminuser_**
 - Open bash in the backend container
-```docker exec -it backend /bin/bash```
+```
+docker exec -it backend /bin/bash
+```
 - Run user create commands
 ```
 python3 manage.py makemigrations
@@ -47,7 +51,9 @@ user.save()
 
 **Step 6: Add auth_groups to database**
 - Open bash the db container 
-```docker exec -it db /bin/bash```
+```
+docker exec -it db /bin/bash
+```
 - Run these commands
 ```
 psql postgres -U postgres
