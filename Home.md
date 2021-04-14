@@ -1,8 +1,12 @@
 **Step 1: Clone GitHub repo**
-```git clone https://github.com/jcahal/SER517-P6-Street-Card.git```
+```
+git clone https://github.com/jcahal/SER517-P6-Street-Card.git
+```
 
 **Step 2: Pull _dockerized_ branch from GitHub**
-```git checkout -b dockerized origin/dockerized```
+```
+git checkout -b dockerized origin/dockerized
+```
 
 **Step 3: Create ./backend/.env and ./frontend/.env**
 ```  
