@@ -1,6 +1,6 @@
 **Step 1: Clone GitHub repo**
 ```
-git clone https://github.com/jcahal/SER517-P6-Street-Card.git
+git clone https://github.com/VectorGen/SER517-P6-Street-Card.git
 ```
 
 **Step 2: Pull _dockerized_ branch from GitHub**
