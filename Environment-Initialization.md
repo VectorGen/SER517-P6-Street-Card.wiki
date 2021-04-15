@@ -3,7 +3,7 @@
 git clone https://github.com/VectorGen/SER517-P6-Street-Card.git
 ```
 
-**Step 2: Create ./backend/.env and ./frontend/.env**
+**Step 2: Create .env files in the ./backend and ./frontend directories**
 ```  
 ./backend/.env
 SECRET_KEY=os.urandom(24)
@@ -20,12 +20,12 @@ REACT_APP_KEY=<your Google Maps Javascript API Key>
 REACT_APP_IP=http://localhost:8000/
 ```
 
-**Step 3:  Run _docker-compose _**
+**Step 3:  Run _docker-compose _ **
 ```
 docker-compose up
 ```
 
-**Step 4: Create _adminuser_**
+**Step 4: Create _adminuser_ **
 - Open bash in the backend container
 ```
 docker exec -it backend /bin/bash
