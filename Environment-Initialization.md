@@ -33,7 +33,7 @@ docker exec -it db /bin/bash
 - Run these commands
 ```
 psql postgres -U postgres
-create database streetcard2
+create database streetcard2;
 ```
 
 
@@ -61,10 +61,9 @@ user.save()
 ```
 docker exec -it db /bin/bash
 ```
-- Run these commands
+- Run these commands (omit the first line if already in psql)
 ```
 psql postgres -U postgres
-create database streetcard2
 \c streetcard2
 insert into auth_group values(1,'admin');
 insert into auth_group values(2,'caseworker');
