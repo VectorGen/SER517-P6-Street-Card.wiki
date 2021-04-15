@@ -1,1 +1,0 @@
-PGAdmin User Guide
