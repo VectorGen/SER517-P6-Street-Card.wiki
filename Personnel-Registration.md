@@ -1,4 +1,4 @@
-1. Log in as an administrator (username = admin, password = admin). 
+1. Log in as an administrator (username = adminuser, password = admin). 
 
 2. Click "register social worker" or "register medical worker" depending on which role you want to register.
 
