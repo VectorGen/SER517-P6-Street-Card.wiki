@@ -1,4 +1,3 @@
-# Medical Personnel Usage
 To use StreetCard as medical personnel perform the following steps.
 
 1. log in to the StreetCard system as a user with a medical personnel role.
